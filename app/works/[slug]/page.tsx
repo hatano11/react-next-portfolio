@@ -34,8 +34,26 @@ export default async function DetailPage({ params }: PageProps) {
               sizes="(max-width: 48rem) calc(100vw - 2.5rem), 46rem" />
           ) : null}
         </header>
-        <div className={styles.content}><RichTextBody content={work.content} /></div>
-      </article>
+  <div className={styles.content}>
+    <RichTextBody content={work.content} />
+  </div>
+
+      {work.links && work.links.length > 0 ? (
+        <div className={styles.links}>
+          {work.links.map((link) => (
+            <a
+              key={link.href}
+              className={styles.externalLink}
+              href={link.href}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {link.label}
+            </a>
+          ))}
+        </div>
+      ) : null}      
+    </article>
     </Container>
   );
 }

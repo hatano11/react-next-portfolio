@@ -1,5 +1,10 @@
 import type { Thumbnail } from "@/types/media";
 
+export type WorkLink = {
+  label: string;
+  href: string;
+};
+
 export type Work = {
   id: string;
   slug: string;
@@ -8,4 +13,5 @@ export type Work = {
   // 初期データは段落配列、CMS移行後はHTML文字列。表示はRichTextBodyが担当します。
   content: string | string[];
   thumbnail?: Thumbnail;
+  links?: WorkLink[];
 };

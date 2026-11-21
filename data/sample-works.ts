@@ -6,17 +6,28 @@ export const sampleWorks: Work[] = [
     slug: "react-pokemon-zukan",
     title: "Reactポケモン図鑑",
     description:
-      "React、TypeScript、外部API、ルーティングを使って制作したポケモン図鑑です。",
+      "PokeAPIから取得したポケモンを、日本語の名前・画像・タイプ・特性・種族値とともに閲覧できるWebアプリです。",
     content: [
-      "PokeAPIから取得したデータを使い、ポケモンの一覧と詳細を表示するWebアプリを制作しました。",
-      "画面を役割ごとのコンポーネントに分け、Propsを使って必要なデータを受け渡しています。",
-      "制作中に起きた問題と解決方法を記録し、ほかの人が実装内容を確認できるようにすることを目指しました。",
+      "React、TypeScript、Viteを使い、PokeAPIから取得したポケモンを一覧と詳細画面に分けて表示するWebアプリを制作しました。",
+      "TanStack Queryでデータ取得・キャッシュ・読み込み状態を管理し、React Routerで一覧から詳細へのページ遷移を実装しました。",
+      "詳細画面では日本語名、画像、説明文、タイプ、特性、種族値を表示し、前後のポケモンへの移動にも対応しています。",
+      "Tailwind CSSで画面幅に応じたカード配置を設定し、GitHub ActionsとGitHub Pagesを使って公開しました。",
     ],
     thumbnail: {
-      url: "/images/sample-work-01.svg",
-      width: 1200,
-      height: 675,
+      url: "/images/pokemon-zukan-wide.png",
+      width: 2940,
+      height: 1672,
     },
+    links: [
+      {
+        label: "公開サイトを見る",
+        href: "https://hatano11.github.io/react-pokemon-zukan/",
+      },
+      {
+        label: "GitHubでコードを見る",
+        href: "https://github.com/hatano11/react-pokemon-zukan",
+      },
+    ],
   },
   {
     id: "about-me-site",
