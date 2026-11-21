@@ -9,7 +9,7 @@ import styles from "./page.module.css";
 
 export default async function HomePage() {
   const works = (await getWorks()).slice(0, 2);
-  const posts = (await getPosts()).slice(0, 3);
+  const posts = (await getPosts()).slice(0, 2);
 
   return (
     <>
