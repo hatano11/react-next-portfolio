@@ -8,11 +8,12 @@ export const sampleWorks: Work[] = [
     description:
       "PokeAPIから取得したポケモンを、日本語の名前・画像・タイプ・特性・種族値とともに閲覧できるWebアプリです。",
     content: [
-      "React、TypeScript、Viteを使い、PokeAPIから取得したポケモンを一覧と詳細画面に分けて表示するWebアプリを制作しました。",
-      "TanStack Queryでデータ取得・キャッシュ・読み込み状態を管理し、React Routerで一覧から詳細へのページ遷移を実装しました。",
-      "詳細画面では日本語名、画像、説明文、タイプ、特性、種族値を表示し、前後のポケモンへの移動にも対応しています。",
-      "Tailwind CSSで画面幅に応じたカード配置を設定し、GitHub ActionsとGitHub Pagesを使って公開しました。",
-    ],
+      "【制作目的】PokeAPIを利用し、Reactで外部APIのデータを取得・表示する流れを学ぶために制作しました。",
+      "【使用技術】React、TypeScript、Vite、Tailwind CSS、TanStack Query、React Router、GitHub Actions、GitHub Pagesを使用しています。",
+      "【主な機能】ポケモンの一覧・詳細表示、日本語名・タイプ・特性・種族値の表示、無限スクロール、前後移動、レスポンシブ表示を実装しました。",
+      "【工夫した点】TanStack Queryで取得状態とキャッシュを管理し、読み込み中はスケルトンを表示しました。詳細URLを再読み込みできるよう、公開時はHashRouterを使用しています。",
+      "【問題と解決】GitHub ActionsでMac専用パッケージが原因のビルドエラーが発生しました。OS固有パッケージの直接依存を削除し、Linux環境でもnpm ciが成功する構成へ修正しました。",
+    ], 
     thumbnail: {
       url: "/images/pokemon-zukan-wide.png",
       width: 2940,
@@ -32,18 +33,36 @@ export const sampleWorks: Work[] = [
   {
     id: "about-me-site",
     slug: "about-me-site",
-    title: "自己紹介サイト",
+    title: "about-me｜自己紹介サイト",
     description:
-      "HTML、CSS、JavaScriptで制作した、学んだことを紹介するWebサイトです。",
+      "プロフィールや好きなゲーム、音楽、アニメ・漫画を紹介するために制作したポートフォリオサイトです。",
     content: [
-      "自分のプロフィール、学習中の技術、制作物を複数のページに分けて掲載しました。",
-      "スマートフォンでもPCでも読みやすいように、画面幅に応じてレイアウトを調整しています。",
-      "GitHub Pagesで公開し、ほかの人がURLから見られるようにしました。",
+      "【制作目的】自分のプロフィールや好きなゲーム、音楽、アニメ・漫画を、複数のページに分けて紹介するために制作しました。",
+
+      "【使用技術】HTML、CSS、JavaScriptを使用しています。GitHubでソースコードを管理し、GitHub Pagesで公開しました。",
+
+      "【ページ構成】TOPではサイト全体の内容と各ページへの導線、PROFILEでは自己紹介と将来の目標、GAMES・MUSIC・ANIME & MANGAでは好きな作品やアーティストを紹介しています。CONTACTには名前・メールアドレス・問い合わせ内容を入力するフォームを配置しました。",
+
+      "【デザイン】黒を基調に、黄色・水色・ピンクのネオンカラーを取り入れ、サイバーパンクの世界観を表現しました。ページごとに背景画像やアクセントカラーを変えながら、サイト全体の統一感も保つようにしました。",
+
+      "【工夫した点】画像と説明文をカード形式で整理し、情報を見つけやすくしました。また、ホバーアニメーションやスムーズスクロールを取り入れ、操作したときの変化が分かるようにしました。",
+
+      "【レスポンシブ対応】画面幅に合わせてレイアウトが変化するように調整し、パソコンだけでなくスマートフォンでも内容を確認しやすくしました。",
     ],
     thumbnail: {
       url: "/images/sample-work-02.svg",
       width: 1200,
       height: 675,
     },
-  },
+    links: [
+      {
+        label: "公開サイトを見る",
+        href: "https://hatano11.github.io/about-me/",
+      },
+      {
+        label: "GitHubでコードを見る",
+        href: "https://github.com/hatano11/about-me",
+      },
+    ],
+  },  
 ];
