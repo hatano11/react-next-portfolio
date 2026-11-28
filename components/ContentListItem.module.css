@@ -59,3 +59,34 @@
     gap: 2rem;
   }
 }
+.thumbnailLink {
+  overflow: hidden;
+  border-radius: 0.75rem;
+}
+
+.thumbnail {
+  display: block;
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.thumbnailLink:hover .thumbnail {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
+
+.thumbnailLink:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .thumbnail {
+    transition: none;
+  }
+
+  .thumbnailLink:hover .thumbnail {
+    transform: none;
+  }
+}

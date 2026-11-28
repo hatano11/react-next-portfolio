@@ -50,9 +50,9 @@ export const sampleWorks: Work[] = [
       "【レスポンシブ対応】画面幅に合わせてレイアウトが変化するように調整し、パソコンだけでなくスマートフォンでも内容を確認しやすくしました。",
     ],
     thumbnail: {
-      url: "/images/sample-work-02.svg",
-      width: 1200,
-      height: 675,
+      url: "/images/about-me-wide.png",
+      width: 2940,
+      height: 1672,
     },
     links: [
       {
