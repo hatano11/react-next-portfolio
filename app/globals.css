@@ -1,11 +1,15 @@
 :root {
-  --color-background: #ffffff;
-  --color-text: #202020;
-  --color-muted: #666666;
-  --color-border: #dedede;
+  --color-background: #f8faff;
+  --color-surface: #ffffff;
+  --color-text: #1e1b4b;
+  --color-muted: #64748b;
+  --color-border: #ddd6fe;
+  --color-accent: #6366f1;
+  --color-cyan: #38bdf8;
+  --color-purple: #8b5cf6;
+  --color-pink: #ec4899;
   --content-width: 52rem;
 }
-
 * {
   box-sizing: border-box;
 }
@@ -17,7 +21,23 @@ html {
 body {
   min-height: 100vh;
   margin: 0;
-  background: var(--color-background);
+  background:
+    radial-gradient(
+      circle at 10% 10%,
+      rgb(56 189 248 / 22%),
+      transparent 26rem
+    ),
+    radial-gradient(
+      circle at 90% 15%,
+      rgb(139 92 246 / 18%),
+      transparent 28rem
+    ),
+    radial-gradient(
+      circle at 50% 90%,
+      rgb(236 72 153 / 12%),
+      transparent 30rem
+    ),
+    var(--color-background);
   color: var(--color-text);
   font-family:
     -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
@@ -38,7 +58,7 @@ svg {
 }
 
 a {
-  color: inherit;
+  color: var(--color-accent);
   text-decoration-thickness: 0.08em;
   text-underline-offset: 0.18em;
 }
@@ -80,5 +100,6 @@ button:focus-visible {
 }
 
 ::selection {
-  background: #ececec;
+  background: #ddd6fe;
+  color: var(--color-text);
 }
